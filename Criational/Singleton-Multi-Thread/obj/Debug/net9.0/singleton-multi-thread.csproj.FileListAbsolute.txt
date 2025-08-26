@@ -1,0 +1,15 @@
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\bin\Debug\net9.0\singleton-multi-thread.exe
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\bin\Debug\net9.0\singleton-multi-thread.deps.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\bin\Debug\net9.0\singleton-multi-thread.runtimeconfig.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\bin\Debug\net9.0\singleton-multi-thread.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\bin\Debug\net9.0\singleton-multi-thread.pdb
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\obj\Debug\net9.0\singleton-multi-thread.GeneratedMSBuildEditorConfig.editorconfig
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\obj\Debug\net9.0\singleton-multi-thread.AssemblyInfoInputs.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\obj\Debug\net9.0\singleton-multi-thread.AssemblyInfo.cs
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\obj\Debug\net9.0\singleton-multi-thread.csproj.CoreCompileInputs.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\obj\Debug\net9.0\singleton-multi-thread.sourcelink.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\obj\Debug\net9.0\singleton-multi-thread.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\obj\Debug\net9.0\refint\singleton-multi-thread.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\obj\Debug\net9.0\singleton-multi-thread.pdb
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\obj\Debug\net9.0\singleton-multi-thread.genruntimeconfig.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread\obj\Debug\net9.0\ref\singleton-multi-thread.dll

@@ -1,0 +1,15 @@
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\bin\Debug\net9.0\factory-method.exe
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\bin\Debug\net9.0\factory-method.deps.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\bin\Debug\net9.0\factory-method.runtimeconfig.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\bin\Debug\net9.0\factory-method.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\bin\Debug\net9.0\factory-method.pdb
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\obj\Debug\net9.0\factory-method.GeneratedMSBuildEditorConfig.editorconfig
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\obj\Debug\net9.0\factory-method.AssemblyInfoInputs.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\obj\Debug\net9.0\factory-method.AssemblyInfo.cs
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\obj\Debug\net9.0\factory-method.csproj.CoreCompileInputs.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\obj\Debug\net9.0\factory-method.sourcelink.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\obj\Debug\net9.0\factory-method.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\obj\Debug\net9.0\refint\factory-method.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\obj\Debug\net9.0\factory-method.pdb
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\obj\Debug\net9.0\factory-method.genruntimeconfig.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\factory-method\obj\Debug\net9.0\ref\factory-method.dll

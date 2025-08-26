@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "singleton-multi-thread-static/1.0.0": {
+        "runtime": {
+          "singleton-multi-thread-static.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "singleton-multi-thread-static/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

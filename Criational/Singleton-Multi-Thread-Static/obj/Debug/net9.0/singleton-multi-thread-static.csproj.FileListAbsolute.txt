@@ -1,0 +1,15 @@
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\bin\Debug\net9.0\singleton-multi-thread-static.exe
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\bin\Debug\net9.0\singleton-multi-thread-static.deps.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\bin\Debug\net9.0\singleton-multi-thread-static.runtimeconfig.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\bin\Debug\net9.0\singleton-multi-thread-static.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\bin\Debug\net9.0\singleton-multi-thread-static.pdb
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\obj\Debug\net9.0\singleton-multi-thread-static.GeneratedMSBuildEditorConfig.editorconfig
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\obj\Debug\net9.0\singleton-multi-thread-static.AssemblyInfoInputs.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\obj\Debug\net9.0\singleton-multi-thread-static.AssemblyInfo.cs
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\obj\Debug\net9.0\singleton-multi-thread-static.csproj.CoreCompileInputs.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\obj\Debug\net9.0\singleton-multi-thread-static.sourcelink.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\obj\Debug\net9.0\singleton-multi-thread-static.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\obj\Debug\net9.0\refint\singleton-multi-thread-static.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\obj\Debug\net9.0\singleton-multi-thread-static.pdb
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\obj\Debug\net9.0\singleton-multi-thread-static.genruntimeconfig.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\singleton-multi-thread-static\obj\Debug\net9.0\ref\singleton-multi-thread-static.dll

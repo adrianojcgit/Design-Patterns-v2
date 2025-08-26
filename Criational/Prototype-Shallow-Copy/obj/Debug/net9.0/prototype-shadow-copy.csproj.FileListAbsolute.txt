@@ -1,0 +1,15 @@
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\bin\Debug\net9.0\prototype-shadow-copy.exe
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\bin\Debug\net9.0\prototype-shadow-copy.deps.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\bin\Debug\net9.0\prototype-shadow-copy.runtimeconfig.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\bin\Debug\net9.0\prototype-shadow-copy.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\bin\Debug\net9.0\prototype-shadow-copy.pdb
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\obj\Debug\net9.0\prototype-shadow-copy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\obj\Debug\net9.0\prototype-shadow-copy.AssemblyInfoInputs.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\obj\Debug\net9.0\prototype-shadow-copy.AssemblyInfo.cs
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\obj\Debug\net9.0\prototype-shadow-copy.csproj.CoreCompileInputs.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\obj\Debug\net9.0\prototype-shadow-copy.sourcelink.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\obj\Debug\net9.0\prototype-shadow-copy.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\obj\Debug\net9.0\refint\prototype-shadow-copy.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\obj\Debug\net9.0\prototype-shadow-copy.pdb
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\obj\Debug\net9.0\prototype-shadow-copy.genruntimeconfig.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-shadow-copy\obj\Debug\net9.0\ref\prototype-shadow-copy.dll

@@ -1,0 +1,15 @@
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\bin\Debug\net9.0\prototype-deep-copy.exe
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\bin\Debug\net9.0\prototype-deep-copy.deps.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\bin\Debug\net9.0\prototype-deep-copy.runtimeconfig.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\bin\Debug\net9.0\prototype-deep-copy.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\bin\Debug\net9.0\prototype-deep-copy.pdb
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\obj\Debug\net9.0\prototype-deep-copy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\obj\Debug\net9.0\prototype-deep-copy.AssemblyInfoInputs.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\obj\Debug\net9.0\prototype-deep-copy.AssemblyInfo.cs
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\obj\Debug\net9.0\prototype-deep-copy.csproj.CoreCompileInputs.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\obj\Debug\net9.0\prototype-deep-copy.sourcelink.json
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\obj\Debug\net9.0\prototype-deep-copy.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\obj\Debug\net9.0\refint\prototype-deep-copy.dll
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\obj\Debug\net9.0\prototype-deep-copy.pdb
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\obj\Debug\net9.0\prototype-deep-copy.genruntimeconfig.cache
+C:\Adriano\Projetos\PadraoProjetos\FilipeNhimi\patterns-criational\prototype-deep-copy\obj\Debug\net9.0\ref\prototype-deep-copy.dll
